@@ -1,0 +1,62 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+         https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+
+    <servlet>
+        <servlet-name>EventManagementSystem</servlet-name>
+        <servlet-class>EventManagementSystem</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>EventManagementSystem</servlet-name>
+        <url-pattern>/home</url-pattern>
+    </servlet-mapping>
+
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+
+    <servlet>
+        <servlet-name>AddUser</servlet-name>
+        <servlet-class>AddUserServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AddUser</servlet-name>
+        <url-pattern>/addUser</url-pattern>
+    </servlet-mapping>
+
+
+    <servlet>
+        <servlet-name>ViewUsers</servlet-name>
+        <servlet-class>ViewUsersServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ViewUsers</servlet-name>
+        <url-pattern>/viewUsers</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>DeleteUser</servlet-name>
+        <servlet-class>DeleteUserServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+    <servlet-name>DeleteUser</servlet-name>
+    <url-pattern>/deleteUser</url-pattern>
+    </servlet-mapping>
+
+
+    <servlet>
+    <servlet-name>UpdateUsers</servlet-name>
+    <servlet-class>UpdateUsersServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+    <servlet-name>UpdateUsers</servlet-name>
+    <url-pattern>/updateUsers</url-pattern>
+    </servlet-mapping>
+</web-app>

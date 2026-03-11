@@ -1,0 +1,55 @@
+<!-- updateUser.html  -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>Update User</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Update User</h2>
+
+<form action="updateUser" method="post">
+
+User ID:
+<input type="number" name="id" required>
+<br><br>
+
+New Name:
+<input type="text" name="name" required>
+<br><br>
+
+New Email:
+<input type="email" name="email" required>
+<br><br>
+
+Event Description:
+<textarea name="event_description"></textarea>
+<br><br>
+
+Event Date:
+<input type="date" name="event_date">
+<br><br>
+
+Venue:
+<input type="text" name="venue">
+<br><br>
+
+Available Seats:
+<input type="number" name="available_seats">
+<br><br>
+
+Registration Fee (INR):
+<input type="number" name="registration_fee" step="0.01">
+<br><br>
+
+<button type="submit">Update Event</button>
+
+</form>
+
+<br>
+<a href="index.html">Back to Home</a>
+
+</body>
+</html>
