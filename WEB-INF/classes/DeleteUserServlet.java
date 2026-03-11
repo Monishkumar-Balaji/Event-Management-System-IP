@@ -9,6 +9,12 @@ public class DeleteUserServlet extends HttpServlet {
                           HttpServletResponse response)
                           throws ServletException, IOException {
 
+        HttpSession session = request.getSession(false);
+        if (session == null || session.getAttribute("user") == null) {
+            response.sendRedirect("login.html");
+            return;
+        }
+
         int id = Integer.parseInt(request.getParameter("id"));
 
         try {

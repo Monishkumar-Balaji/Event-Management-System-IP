@@ -9,6 +9,12 @@ public class UpdateUserServlet extends HttpServlet {
                           HttpServletResponse response)
                           throws ServletException, IOException {
 
+        HttpSession session = request.getSession(false);
+        if (session == null || session.getAttribute("user") == null) {
+            response.sendRedirect("login.html");
+            return;
+        }
+
         int id = Integer.parseInt(request.getParameter("id"));
         String name = request.getParameter("name");
         String email = request.getParameter("email");

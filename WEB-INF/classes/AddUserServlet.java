@@ -9,6 +9,12 @@ public class AddUserServlet extends HttpServlet {
                           HttpServletResponse response)
                           throws ServletException, IOException {
 
+        HttpSession session = request.getSession(false);
+        if (session == null || session.getAttribute("user") == null) {
+            response.sendRedirect("login.html");
+            return;
+        }
+
         String name = request.getParameter("name");
         String email = request.getParameter("email");
         String eventDescription = request.getParameter("event_description");
